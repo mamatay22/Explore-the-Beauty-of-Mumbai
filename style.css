@@ -1,7 +1,7 @@
 body {
     margin: 0;
     padding: 0;
-    /* background-image: url("bandra1.jpg"); */
+    background-image: url("hom3.jpg");
 }
 .body3 {
     background-color: #0c9e9e;
@@ -155,7 +155,7 @@ footer {
 }
 
 .box:hover {
-    background-color: #f1f5f9;
+    background-color: #3aecdd;
     cursor: pointer;
 }
 

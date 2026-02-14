@@ -10,15 +10,21 @@
         <style>
             .video-section {
                 display: flex;
-                justify-content: space-around;
+                justify-content: space-between;
+                /* images ke beech proper spacing */
                 align-items: center;
                 margin: 30px 0;
-                flex-wrap: wrap;
-                /* responsive */
+                flex-wrap: nowrap;
+                /* prevent wrapping to next line */
+                gap: 20px;
+                /* optional spacing between images */
             }
 
-            .video-section video {
-                width: 30%;
+            .video-section .video-img {
+                flex: 1 1 0;
+                /* 3 images equally share row */
+                max-width: 32%;
+                /* ensure 3 images fit in one row with gap */
                 height: 400px;
                 object-fit: cover;
                 border-radius: 10px;
@@ -64,20 +70,12 @@
         <!-- <br><br><br><br><br><br><br><br><br><br>
         <br><br><br><br><br><br> -->
 
-        <!-- 3 Auto Play Videos -->
+        <!-- 3 Auto Play image -->
         <div class="video-section">
 
-            <video autoplay loop muted playsinline>
-                <source src="juhu2.mp4" type="video/mp4">
-            </video>
-
-            <video autoplay loop muted playsinline>
-                <source src="bandraday.mp4" type="video/mp4">
-            </video>
-
-            <video autoplay loop muted playsinline>
-                <source src="marin.mp4" type="video/mp4">
-            </video>
+            <img src="home2.webp" alt="Juhu Beach" class="video-img">
+            <img src="marin.jpg" alt="Bandra Day" class="video-img">
+            <img src="mauntain3.jpg" alt="Marine Beach" class="video-img">
 
         </div>
 
